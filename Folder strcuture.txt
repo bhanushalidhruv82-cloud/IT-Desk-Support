@@ -1,0 +1,25 @@
+it-helpdesk-ai/
+│
+├── venv/
+│
+├── data/
+│   ├── kb.json              # All 8 knowledge articles
+│   ├── directory.json       # Employee directory
+│   ├── config.json          # Categories and confidence threshold
+│   └── scenarios.json       # 11 assessment test scenarios
+│
+├── database/
+│   └── helpdesk.db          # SQLite database
+│
+├── make_files.py
+├── safety.py                # Password, OTP and token masking
+├── engine.py                # Classification, retrieval, confidence,
+│                             # citations and LLM fallback
+├── app.py                   # Chat UI and admin dashboard
+├── evaluate.py              # Automated testing
+│
+├── README.md
+├── AI_LOG.md
+├── requirements.txt
+├── .env.example
+└── .gitignore

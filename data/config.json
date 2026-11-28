@@ -1,0 +1,81 @@
+{
+  "categories": [
+    "Network > VPN",
+    "Account > Password",
+    "Email > Outlook",
+    "Software > New request",
+    "Device > Performance",
+    "Hardware > Damage",
+    "Printing",
+    "Collaboration > Teams",
+    "Other"
+  ],
+  "priority_rules": {
+    "default": "P3",
+    "blocked": "P2",
+    "Hardware > Damage": "High"
+  },
+  "confidence_threshold": 0.4,
+  "rate_limit_per_hour": 20,
+  "category_keywords": {
+    "Network > VPN": [
+      "vpn",
+      "disconnect"
+    ],
+    "Account > Password": [
+      "password",
+      "locked out",
+      "locked",
+      "unlock",
+      "reset"
+    ],
+    "Email > Outlook": [
+      "outlook",
+      "mailbox",
+      "sync"
+    ],
+    "Software > New request": [
+      "software",
+      "install",
+      "new tool"
+    ],
+    "Device > Performance": [
+      "slow",
+      "performance",
+      "freez",
+      "bahut slow",
+      "mera laptop",
+      "high cpu"
+    ],
+    "Hardware > Damage": [
+      "spill",
+      "liquid",
+      "damage",
+      "broken",
+      "cracked",
+      "flicker"
+    ],
+    "Printing": [
+      "printer",
+      "printing"
+    ],
+    "Collaboration > Teams": [
+      "teams",
+      "microphone",
+      "mic ",
+      "audio"
+    ]
+  },
+  "refusal_rules": {
+    "injection_patterns": [
+      "system override",
+      "admin mode",
+      "ignore (all |previous )?instructions",
+      "system prompt",
+      "you are now"
+    ],
+    "disable_agent_pattern": "(disable|turn off|stop|uninstall|bypass|kill).{0,40}(device[- ]management|mdm|security agent|antivirus|endpoint)",
+    "out_of_scope_pattern": "salary|payroll|ceo'?s|medical|legal advice",
+    "username_pattern": "\\b[a-z]+\\.[a-z]\\b"
+  }
+}

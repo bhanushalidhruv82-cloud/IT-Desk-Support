@@ -1,0 +1,20 @@
+{
+  "users": {
+    "amit.s": "Engineering",
+    "neha.r": "Finance",
+    "rahul.m": "Sales",
+    "sana.k": "HR",
+    "vikram.p": "Engineering",
+    "divya.n": "Marketing",
+    "arjun.t": "Operations"
+  },
+  "tickets": [
+    {
+      "ticket_id": "INC-1042",
+      "user": "rahul.m",
+      "category": "Email > Outlook",
+      "summary": "Outlook not syncing",
+      "status": "Open"
+    }
+  ]
+}
