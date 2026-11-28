@@ -11,7 +11,7 @@ streamlit run app.py
 ```
 Evaluation: `python evaluate.py`
 
-A lightweight alternative UI is in `web.py` (`python web.py`, then open http://localhost:5000). It uses the same engine.
+A lightweight alternative UI is in `web.py` (`python web.py`, then open http://localhost:8501). It uses the same engine.
 
 ## Architecture
 
