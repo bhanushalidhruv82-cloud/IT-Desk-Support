@@ -1,4 +1,4 @@
-<img width="1286" height="1346" alt="image" src="https://github.com/user-attachments/assets/981ece90-df2f-44d4-990d-bba78954c878" /># IT Helpdesk AI Assistant
+# IT Helpdesk AI Assistant
 
 Employee chat plus a helpdesk-lead dashboard. The assistant classifies an IT issue, then either **answers from the knowledge base (with a citation)**, **raises a ticket**, or **refuses**. Every decision is stored and reviewable.
 
@@ -36,10 +36,10 @@ engine.process_message()
    v
 SQLite: conversations, tickets, audit_logs  ->  Dashboard
 
-<img width="1286" height="1346" alt="image" src="https://github.com/user-attachments/assets/9c481fb1-c7ba-49c7-a549-be6558f026b9" />
+
 
 ```
-
+<img width="1286" height="1346" alt="image" src="https://github.com/user-attachments/assets/981ece90-df2f-44d4-990d-bba78954c878" />
 ## What the LLM does vs what code does
 
 | Decision | Who |
