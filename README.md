@@ -16,7 +16,8 @@ A lightweight alternative UI is in `web.py` (`python web.py`, then open http://l
 ## Architecture
 
 <img width="1286" height="1346" alt="image" src="https://github.com/user-attachments/assets/981ece90-df2f-44d4-990d-bba78954c878" />
-## What the LLM does vs what code does
+
+##  What the LLM does vs what code does
 
 | Decision | Who |
 |---|---|
