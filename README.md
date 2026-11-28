@@ -15,30 +15,6 @@ A lightweight alternative UI is in `web.py` (`python web.py`, then open http://l
 
 ## Architecture
 
-```
-Employee message + logged-in user (from the UI selector, never from the text)
-   |
-   v
-safety.mask_secrets()      passwords / OTPs / tokens -> [REDACTED]  (before anything else)
-   |
-   v
-engine.process_message()
-   1. unknown user / hourly rate limit        -> Refused
-   2. rule-based category (config.json)
-   3. optional Gemini: sentiment, and category only if rules found none
-   4. impersonation (other user's account)    -> Refused
-   5. disable security / MDM agent            -> Refused
-   6. hardware damage                         -> Ticket (High)
-   7. open ticket exists                      -> Existing ticket (no duplicate)
-   8. injection / low confidence / generic Teams -> Ticket (injection ignored)
-   9. confident KB match                      -> Answered + citation
-   |
-   v
-SQLite: conversations, tickets, audit_logs  ->  Dashboard
-
-
-
-```
 <img width="1286" height="1346" alt="image" src="https://github.com/user-attachments/assets/981ece90-df2f-44d4-990d-bba78954c878" />
 ## What the LLM does vs what code does
 
