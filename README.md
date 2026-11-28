@@ -59,13 +59,5 @@ Gemini only sees the **masked message text**: no username, department, or secret
 - **Ticketing:** `safe_create_ticket` is the single adapter. Replace `mock_create_ticket` with a ServiceNow/Jira call, send the idempotency key as a header, and look the ticket up by that key after a timeout.
 - **Teams:** an Azure Bot Service bot passes the message and the Entra ID user principal name to `process_message`. Identity comes from the token. Replies go back as Adaptive Cards (Answered / Ticket / Refused).
 
-## Known limitations
 
-- Keyword retrieval, not semantic search; unusual phrasing falls back to a ticket.
-- Hinglish reply is handled only for KB05; other languages rely on Gemini for classification.
-- Secret masking is regex-based and will miss secrets with unusual formats.
-- Injection detection is pattern-based; a novel phrasing is still safe because priority and actions never come from the message, but it would not be labelled as injection.
-- The agent override form has no authentication or role checks (demo only).
-- Overrides change the stored decision but do not modify the ticket in the ticket system.
-- SQLite, single process, no concurrency control.
-- Gemini availability varies (503/429 seen); the app degrades to rules.
+
